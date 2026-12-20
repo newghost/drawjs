@@ -35,19 +35,22 @@
           <mxGeometry relative="1" x="-0.0789" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#0066CC;strokeWidth=2;fontStyle=1;" value="尾区工业PoE交换机&lt;br&gt;10电口 + 2×SFP&lt;br&gt;已用：电1~7 / SFP1~2" vertex="1">
-          <mxGeometry height="80" width="150" x="162" y="400.5" as="geometry" />
+          <mxGeometry height="80" width="150" x="170" y="400" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#0066CC;strokeWidth=2;fontStyle=1;" value="中区工业PoE交换机&lt;br&gt;10电口 + 2×SFP&lt;br&gt;已用：电1~4 / SFP1~2" vertex="1">
-          <mxGeometry height="80" width="230" x="1530" y="350" as="geometry" />
+          <mxGeometry height="80" width="230" x="1418" y="364" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#0066CC;strokeWidth=2;fontStyle=1;" value="首区工业PoE交换机&lt;br&gt;10电口 + 2×SFP&lt;br&gt;已用：电1~7 / SFP1~2" vertex="1">
           <mxGeometry height="80" width="260" x="2280" y="405" as="geometry" />
         </mxCell>
-        <mxCell id="AQgowPTmJDshOgTWYyHi-14" edge="1" parent="1" source="AQgowPTmJDshOgTWYyHi-28" style="endArrow=none;startArrow=none;html=1;strokeColor=#CC0000;strokeWidth=3;" target="AQgowPTmJDshOgTWYyHi-4" value="SFP1 铠装光缆">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="AQgowPTmJDshOgTWYyHi-15" edge="1" parent="1" source="AQgowPTmJDshOgTWYyHi-28" style="endArrow=none;startArrow=none;html=1;strokeColor=#CC0000;strokeWidth=3;" target="AQgowPTmJDshOgTWYyHi-4" value="SFP2 铠装光缆">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="AQgowPTmJDshOgTWYyHi-15" edge="1" parent="1" source="AQgowPTmJDshOgTWYyHi-11" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#CC0000;strokeWidth=3;exitX=0.5;exitY=0;exitDx=0;exitDy=0;startFill=1;endFill=1;edgeStyle=orthogonalEdgeStyle;" target="AQgowPTmJDshOgTWYyHi-4" value="SFP2 铠装光缆">
+          <mxGeometry relative="1" x="0.4858" as="geometry">
+            <Array as="points">
+              <mxPoint x="245" y="350" />
+              <mxPoint x="480" y="350" />
+              <mxPoint x="480" y="455.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-17" edge="1" parent="1" source="AQgowPTmJDshOgTWYyHi-12" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#CC0000;strokeWidth=5;edgeStyle=orthogonalEdgeStyle;startFill=1;endFill=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="AQgowPTmJDshOgTWYyHi-4" value="SFP2 铠装光缆">
           <mxGeometry relative="1" as="geometry" />
@@ -71,7 +74,7 @@
           <mxGeometry height="45" width="150" x="50" y="330" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="CAM-OPT-T02 光学Cam2&lt;div&gt;(电口6)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="45" width="150" y="418" as="geometry" />
+          <mxGeometry height="45" width="150" x="2" y="418" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-T01 鱼眼Cam1&lt;div&gt;(电口3)&lt;/div&gt;" vertex="1">
           <mxGeometry height="45" width="150" x="240" y="745" as="geometry" />
@@ -103,26 +106,26 @@
         <mxCell id="AQgowPTmJDshOgTWYyHi-36" edge="1" parent="1" source="AQgowPTmJDshOgTWYyHi-27" style="endArrow=none;html=1;strokeColor=#0066CC;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;" target="AQgowPTmJDshOgTWYyHi-11">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="AQgowPTmJDshOgTWYyHi-37" edge="1" parent="1" source="AQgowPTmJDshOgTWYyHi-28" style="endArrow=none;html=1;strokeColor=#0066CC;strokeWidth=1.5;" target="AQgowPTmJDshOgTWYyHi-11">
+        <mxCell id="AQgowPTmJDshOgTWYyHi-37" edge="1" parent="1" source="AQgowPTmJDshOgTWYyHi-28" style="endArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;entryX=1;entryY=0.5;entryDx=0;entryDy=0;startArrow=classic;startFill=1;endFill=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="AQgowPTmJDshOgTWYyHi-11">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="MMW-M01 左舷毫米波" vertex="1">
-          <mxGeometry height="45" width="150" x="1467" y="130" as="geometry" />
+          <mxGeometry height="45" width="150" x="1355" y="130" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-M01 转换设备(电口5)" vertex="1">
-          <mxGeometry height="45" width="150" x="1467" y="205" as="geometry" />
+          <mxGeometry height="45" width="150" x="1355" y="205" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="MMW-M02 右舷毫米波" vertex="1">
-          <mxGeometry height="45" width="150" x="1467" y="745" as="geometry" />
+          <mxGeometry height="45" width="150" x="1355" y="745" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-M02 转换设备(电口6)" vertex="1">
-          <mxGeometry height="45" width="150" x="1467" y="690" as="geometry" />
+          <mxGeometry height="45" width="150" x="1355" y="690" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-M01 鱼眼Cam1(电口2)" vertex="1">
-          <mxGeometry height="45" width="150" x="1628" y="130" as="geometry" />
+          <mxGeometry height="45" width="150" x="1516" y="130" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-M02 鱼眼Cam2(电口4)" vertex="1">
-          <mxGeometry height="45" width="150" x="1628" y="745" as="geometry" />
+          <mxGeometry height="45" width="150" x="1516" y="745" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-46" edge="1" parent="1" source="AQgowPTmJDshOgTWYyHi-38" style="endArrow=none;html=1;strokeColor=#D79B00;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;" target="AQgowPTmJDshOgTWYyHi-39">
           <mxGeometry relative="1" as="geometry" />
@@ -225,20 +228,8 @@
             <mxPoint x="2680" y="490" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="9wppwJfsMGAor6Fdpwxf-1" edge="1" parent="1" source="AQgowPTmJDshOgTWYyHi-11" style="endArrow=none;startArrow=none;html=1;strokeColor=#CC0000;strokeWidth=3;" target="AQgowPTmJDshOgTWYyHi-28" value="">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="312" y="439" as="sourcePoint" />
-            <mxPoint x="395" y="438" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="9wppwJfsMGAor6Fdpwxf-2" edge="1" parent="1" source="AQgowPTmJDshOgTWYyHi-11" style="endArrow=none;startArrow=none;html=1;strokeColor=#CC0000;strokeWidth=3;" target="AQgowPTmJDshOgTWYyHi-28" value="">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="312" y="439" as="sourcePoint" />
-            <mxPoint x="531" y="437" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=11;" value="THM-T01 热成像Cam&lt;div&gt;(电口4)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="45" width="125.5" x="330" y="418" as="geometry" />
+          <mxGeometry height="45" width="125.5" x="347" y="418" as="geometry" />
         </mxCell>
         <mxCell id="9wppwJfsMGAor6Fdpwxf-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="CAM-OPT-T03 光学Cam3&lt;div&gt;(电口8)&lt;/div&gt;" vertex="1">
           <mxGeometry height="45" width="150" x="50" y="505.5" as="geometry" />
