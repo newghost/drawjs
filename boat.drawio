@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="驳船网络拓扑优化版" id="NN0JphuDMov_SHi4GrR5">
-    <mxGraphModel dx="2809" dy="871" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="3427" dy="1506" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -35,7 +35,7 @@
           <mxGeometry relative="1" x="-0.0789" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#0066CC;strokeWidth=2;fontStyle=1;" value="尾区工业PoE交换机&lt;br&gt;10电口 + 2×SFP&lt;br&gt;已用：电1~7 / SFP1~2" vertex="1">
-          <mxGeometry height="80" width="172" x="140" y="400.5" as="geometry" />
+          <mxGeometry height="80" width="150" x="162" y="400.5" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#0066CC;strokeWidth=2;fontStyle=1;" value="中区工业PoE交换机&lt;br&gt;10电口 + 2×SFP&lt;br&gt;已用：电1~4 / SFP1~2" vertex="1">
           <mxGeometry height="80" width="230" x="1530" y="350" as="geometry" />
@@ -71,7 +71,7 @@
           <mxGeometry height="45" width="150" x="50" y="330" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="CAM-OPT-T02 光学Cam2&lt;div&gt;(电口6)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="45" width="150" x="-30" y="418" as="geometry" />
+          <mxGeometry height="45" width="150" y="418" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-T01 鱼眼Cam1&lt;div&gt;(电口3)&lt;/div&gt;" vertex="1">
           <mxGeometry height="45" width="150" x="240" y="745" as="geometry" />
