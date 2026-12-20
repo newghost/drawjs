@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="驳船网络拓扑优化版" id="NN0JphuDMov_SHi4GrR5">
-    <mxGraphModel dx="3713" dy="1268" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="4254" dy="1506" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -108,19 +108,19 @@
         <mxCell id="AQgowPTmJDshOgTWYyHi-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="MMW-M01 左舷毫米波" vertex="1">
           <mxGeometry height="45" width="150" x="1355" y="130" as="geometry" />
         </mxCell>
-        <mxCell id="AQgowPTmJDshOgTWYyHi-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-M01 转换设备(电口5)" vertex="1">
+        <mxCell id="AQgowPTmJDshOgTWYyHi-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-M01 转换设备&lt;div&gt;(电口5)&lt;/div&gt;" vertex="1">
           <mxGeometry height="45" width="150" x="1355" y="205" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="MMW-M02 右舷毫米波" vertex="1">
           <mxGeometry height="45" width="150" x="1355" y="745" as="geometry" />
         </mxCell>
-        <mxCell id="AQgowPTmJDshOgTWYyHi-41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-M02 转换设备(电口6)" vertex="1">
+        <mxCell id="AQgowPTmJDshOgTWYyHi-41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-M02 转换设备&lt;div&gt;(电口6)&lt;/div&gt;" vertex="1">
           <mxGeometry height="45" width="150" x="1355" y="690" as="geometry" />
         </mxCell>
-        <mxCell id="AQgowPTmJDshOgTWYyHi-44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-M01 鱼眼Cam1(电口2)" vertex="1">
+        <mxCell id="AQgowPTmJDshOgTWYyHi-44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-M01 鱼眼Cam1&lt;div&gt;(电口2)&lt;/div&gt;" vertex="1">
           <mxGeometry height="45" width="150" x="1516" y="130" as="geometry" />
         </mxCell>
-        <mxCell id="AQgowPTmJDshOgTWYyHi-45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-M02 鱼眼Cam2(电口4)" vertex="1">
+        <mxCell id="AQgowPTmJDshOgTWYyHi-45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-M02 鱼眼Cam2&lt;div&gt;(电口4)&lt;/div&gt;" vertex="1">
           <mxGeometry height="45" width="150" x="1516" y="745" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-46" edge="1" parent="1" source="AQgowPTmJDshOgTWYyHi-38" style="endArrow=none;html=1;strokeColor=#D79B00;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;" target="AQgowPTmJDshOgTWYyHi-39">
