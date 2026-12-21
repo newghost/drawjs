@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="驳船网络拓扑优化版" id="Cb_mXRmLhPU1GARUiHpX">
-    <mxGraphModel dx="1190" dy="692" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="1703" dy="990" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -8,22 +8,22 @@
           <mxGeometry height="796" width="2745.82" x="81.33" y="124" as="geometry" />
         </mxCell>
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;dashed=1;verticalAlign=top;fontStyle=1;fontSize=14;" value="船舶管理控制区· VLAN隔离" vertex="1">
-          <mxGeometry height="355" width="410" x="310" y="285" as="geometry" />
+          <mxGeometry height="355" width="410" x="310" y="380" as="geometry" />
         </mxCell>
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;fontStyle=1;" value="集控室核心交换机&lt;br&gt;网管型 + 8×SFP光口 + 电口&lt;br&gt;VLAN10监控 / VLAN20AI / VLAN30岸基" vertex="1">
-          <mxGeometry height="90" width="230" x="457" y="490.5" as="geometry" />
+          <mxGeometry height="90" width="230" x="457" y="574.5" as="geometry" />
         </mxCell>
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-4" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-5" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="t5VuJKEPmmwBNS_HeLNY-6" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="边缘AI / NVR服务器/ 船舶服务器" vertex="1">
-          <mxGeometry height="50" width="220" x="462.5" y="415" as="geometry" />
+          <mxGeometry height="50" width="220" x="462.5" y="496" as="geometry" />
         </mxCell>
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="岸基 / 卫星通信网关&lt;br&gt;防火墙 + SFP7/8 双链路" vertex="1">
-          <mxGeometry height="50" width="230" x="457.5" y="340" as="geometry" />
+          <mxGeometry height="50" width="230" x="457.5" y="421" as="geometry" />
         </mxCell>
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="集控室监控终端&lt;br&gt;核心电口2" vertex="1">
-          <mxGeometry height="90" width="118.5" x="841.5" y="630.5" as="geometry" />
+          <mxGeometry height="90" width="118.5" x="700" y="739.5" as="geometry" />
         </mxCell>
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-8" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-3" style="endArrow=none;startArrow=none;html=1;strokeColor=#0066CC;strokeWidth=1.5;" target="t5VuJKEPmmwBNS_HeLNY-5" value="电口聚合">
           <mxGeometry relative="1" as="geometry" />
@@ -31,34 +31,44 @@
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-9" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-3" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;exitX=1;exitY=0.75;exitDx=0;exitDy=0;startFill=1;endFill=1;" target="t5VuJKEPmmwBNS_HeLNY-7" value="电口">
           <mxGeometry relative="1" x="-0.0789" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#0066CC;strokeWidth=2;fontStyle=1;" value="PoE交换机&lt;br&gt;12电口&lt;br&gt;已用：电1~5" vertex="1">
-          <mxGeometry height="195.5" width="80" x="345" y="342.25" as="geometry" />
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#0066CC;strokeWidth=2;fontStyle=1;" value="PoE交换机&lt;br&gt;12电口&lt;br&gt;已用：电1~6" vertex="1">
+          <mxGeometry height="195.5" width="80" x="345" y="423.25" as="geometry" />
         </mxCell>
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#0066CC;strokeWidth=2;fontStyle=1;" value="中区工业PoE交换机&lt;br&gt;12电口 + 2×SFP&lt;br&gt;已用：电1~4 / SFP1~2" vertex="1">
-          <mxGeometry height="80" width="230" x="1498" y="444" as="geometry" />
+          <mxGeometry height="80" width="230" x="1498" y="476" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#0066CC;strokeWidth=2;fontStyle=1;" value="首区工业PoE交换机&lt;br&gt;12电口 + 2×SFP&lt;br&gt;已用：电1~8 / SFP1~2" vertex="1">
-          <mxGeometry height="80" width="260" x="2360" y="485" as="geometry" />
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#0066CC;strokeWidth=2;fontStyle=1;" value="首区工业PoE交换机&lt;br&gt;12电口 + 2×SFP&lt;br&gt;已用：电1~5 / SFP1~2" vertex="1">
+          <mxGeometry height="80" width="250" x="2360" y="485" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-14" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-11" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#CC0000;strokeWidth=5;edgeStyle=orthogonalEdgeStyle;startFill=1;endFill=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="t5VuJKEPmmwBNS_HeLNY-3" value="SFP2 铠装光缆">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-14" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-11" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#CC0000;strokeWidth=5;edgeStyle=orthogonalEdgeStyle;startFill=1;endFill=1;entryX=1.009;entryY=0.176;entryDx=0;entryDy=0;entryPerimeter=0;" target="t5VuJKEPmmwBNS_HeLNY-3" value="SFP2 铠装光缆">
+          <mxGeometry relative="1" x="0.0008" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="516" />
+              <mxPoint x="760" y="590.3" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-15" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-12" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#CC0000;strokeWidth=5;startFill=1;endFill=1;" target="t5VuJKEPmmwBNS_HeLNY-3" value="5">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-15" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-12" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#CC0000;strokeWidth=5;startFill=1;endFill=1;edgeStyle=orthogonalEdgeStyle;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="t5VuJKEPmmwBNS_HeLNY-3" value="5">
+          <mxGeometry relative="1" x="-0.0506" as="geometry">
+            <Array as="points">
+              <mxPoint x="2270" y="525" />
+              <mxPoint x="2270" y="619.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="MMW-T01 毫米波雷达" vertex="1">
-          <mxGeometry height="45" width="125.5" x="169.25" y="470" as="geometry" />
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="MMW-T01 毫米波雷达&lt;div&gt;&lt;span style=&quot;font-size: 11px; font-weight: 700;&quot;&gt;(电口4)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="125.5" x="169.25" y="550" as="geometry" />
         </mxCell>
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-T01&lt;br&gt;串口转换设备" vertex="1">
-          <mxGeometry height="45" width="70" x="330" y="570" as="geometry" />
+          <mxGeometry height="45" width="70" x="330" y="679" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="CAM-PTZ-T01 球机&lt;div&gt;(电口6)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="45" width="125.5" x="169.25" y="369" as="geometry" />
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="CAM-PTZ-T01 球机&lt;div&gt;(电口2)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="125.5" x="169.25" y="449" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-T01 鱼眼Cam1&lt;div&gt;(电口3)&lt;/div&gt;" vertex="1">
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-T01 鱼眼Cam1&lt;div&gt;(电口6)&lt;/div&gt;" vertex="1">
           <mxGeometry height="45" width="150" x="150" y="840" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-T02 鱼眼Cam2&lt;div&gt;(电口7)&lt;/div&gt;" vertex="1">
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-T02 鱼眼Cam2&lt;div&gt;(电口5)&lt;/div&gt;" vertex="1">
           <mxGeometry height="45" width="150" x="150" y="200" as="geometry" />
         </mxCell>
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-24" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#D79B00;strokeWidth=1.5;">
@@ -125,35 +135,22 @@
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-44" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-38" style="endArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;entryX=0.75;entryY=1;entryDx=0;entryDy=0;startArrow=block;startFill=1;endFill=1;" target="t5VuJKEPmmwBNS_HeLNY-11">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="MMW-B01 左舷毫米波" vertex="1">
-          <mxGeometry height="45" width="155" x="2520" y="210" as="geometry" />
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-B01 串口转换设备&lt;div&gt;(电口3)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="155" x="2465" y="590" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-B01 转换设备&lt;div&gt;(电口1)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="45" width="155" x="2520" y="285" as="geometry" />
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;rotation=0;" value="CAM-PTZ-B01 球机Cam1&lt;div&gt;(电口2)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="155" x="2660" y="516" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="MMW-B02 右舷毫米波" vertex="1">
-          <mxGeometry height="45" width="155" x="2505" y="825" as="geometry" />
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-51" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-B01 鱼眼Cam1&lt;div&gt;(电口4)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="155" x="2332" y="210" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-48" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-B02 转换设备&lt;div&gt;(电口4)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="45" width="155" x="2505" y="740" as="geometry" />
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-52" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-B02 鱼眼Cam2&lt;div&gt;(电口5)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="155" x="2328" y="827" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;rotation=0;" value="CAM-OPT-B01 光学Cam1&lt;div&gt;(电口2)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="45" width="155" x="2580" y="415" as="geometry" />
-        </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-50" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;rotation=0;" value="CAM-OPT-B02 光学Cam2&lt;div&gt;(电口5)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="45" width="155" x="2580" y="581" as="geometry" />
-        </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-51" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-B01 鱼眼Cam1&lt;div&gt;(电口3)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="45" width="155" x="2360" y="210" as="geometry" />
-        </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-52" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-B02 鱼眼Cam2&lt;div&gt;(电口6)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="45" width="155" x="2330" y="825" as="geometry" />
-        </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-53" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-47" style="endArrow=none;html=1;strokeColor=#D79B00;strokeWidth=1.5;" target="t5VuJKEPmmwBNS_HeLNY-48">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-54" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-46" style="endArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;entryX=0.75;entryY=0;entryDx=0;entryDy=0;startArrow=classic;startFill=1;endFill=1;" target="t5VuJKEPmmwBNS_HeLNY-12">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-53" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-68" style="endArrow=classic;html=1;strokeColor=#D79B00;strokeWidth=1.5;exitX=0;exitY=0.5;exitDx=0;exitDy=0;startArrow=classic;startFill=1;endFill=1;" target="t5VuJKEPmmwBNS_HeLNY-48">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2648" y="592.5" as="sourcePoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-55" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-48" style="endArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;entryX=0.75;entryY=1;entryDx=0;entryDy=0;startArrow=classic;startFill=1;endFill=1;" target="t5VuJKEPmmwBNS_HeLNY-12">
           <mxGeometry relative="1" as="geometry">
@@ -163,75 +160,48 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-56" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-49" style="endArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;startArrow=classic;startFill=1;endFill=1;" target="t5VuJKEPmmwBNS_HeLNY-12">
-          <mxGeometry relative="1" x="0.1912" as="geometry" />
-        </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-57" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-50" style="endArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;startArrow=classic;startFill=1;endFill=1;" target="t5VuJKEPmmwBNS_HeLNY-12">
-          <mxGeometry relative="1" x="0.1405" as="geometry" />
-        </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-58" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-51" style="endArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;startArrow=classic;startFill=1;endFill=1;" target="t5VuJKEPmmwBNS_HeLNY-12">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="2432.5" y="390" />
-              <mxPoint x="2490" y="390" />
-            </Array>
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-56" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-49" style="endArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;startArrow=classic;startFill=1;endFill=1;">
+          <mxGeometry relative="1" x="-0.0338" as="geometry">
+            <mxPoint x="2690" y="555" as="sourcePoint" />
+            <mxPoint x="2610" y="527.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-59" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-52" style="endArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;startArrow=blockThin;startFill=1;endFill=1;" target="t5VuJKEPmmwBNS_HeLNY-12">
-          <mxGeometry relative="1" x="-0.0101" as="geometry">
-            <Array as="points">
-              <mxPoint x="2427.5" y="640" />
-              <mxPoint x="2490" y="640" />
-            </Array>
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-58" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-51" style="endArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;startArrow=classic;startFill=1;endFill=1;entryX=0.204;entryY=-0.006;entryDx=0;entryDy=0;entryPerimeter=0;" target="t5VuJKEPmmwBNS_HeLNY-12">
+          <mxGeometry relative="1" x="-0.2131" as="geometry" />
+        </mxCell>
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-59" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-52" style="endArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;startArrow=blockThin;startFill=1;endFill=1;entryX=0.181;entryY=0.993;entryDx=0;entryDy=0;entryPerimeter=0;" target="t5VuJKEPmmwBNS_HeLNY-12">
+          <mxGeometry relative="1" x="0.2051" as="geometry">
+            <Array as="points" />
+            <mxPoint x="2428.5" y="825" as="sourcePoint" />
+            <mxPoint x="2420.9999999999995" y="565.0000000000001" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-60" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="t5VuJKEPmmwBNS_HeLNY-12">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-61" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-63" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="t5VuJKEPmmwBNS_HeLNY-12">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-62" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-63" style="edgeStyle=none;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="t5VuJKEPmmwBNS_HeLNY-12">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="2650" y="490" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-63" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="CAM-OPT-B03 光学Cam3&lt;div&gt;(电口7)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="45" width="150" x="2670" y="502.5" as="geometry" />
-        </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-64" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-12" style="endArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;startArrow=classic;startFill=1;endFill=1;" target="t5VuJKEPmmwBNS_HeLNY-63">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="2788" y="780" as="sourcePoint" />
-            <mxPoint x="2760" y="570" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-65" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d6b656;strokeColor=#FFF2CC;fontStyle=1;fontSize=11;" value="THM-T01 热成像Cam&lt;div&gt;(电口4)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="45" width="125.5" x="169.25" y="418" as="geometry" />
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-65" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d6b656;strokeColor=#FFF2CC;fontStyle=1;fontSize=11;" value="THM-T01 热成像Cam&lt;div&gt;(电口3)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="125.5" x="169.25" y="498" as="geometry" />
         </mxCell>
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-68" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="MMW-B03 船首毫米波" vertex="1">
-          <mxGeometry height="130" width="40" x="2898" y="430" as="geometry" />
+          <mxGeometry height="45" width="155" x="2660" y="590" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-69" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-B03 转换设备&lt;div&gt;(电口8)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="130" width="40" x="2830" y="430" as="geometry" />
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-72" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;span style=&quot;color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-weight: 600; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;全船网络拓扑总图&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;ol start=&quot;1&quot;&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;网络区域划分：&lt;/strong&gt; 全船按照尾区、中区、首区划分为三个网络区域，分别设置区域集控箱，用于前端设备供电、网络接入及数据汇聚。本图为全船网络拓扑示意图，仅体现网络连接关系及设备部署区域，不包含具体电气设备及控制回路细节。&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;网络架构：&lt;/strong&gt; 各区域集控箱内配置工业级PoE交换机，为前端网络设备提供以太网接入及PoE供电，并汇聚区域内设备数据，统一回传至集控室核心交换机。区域网络主干原则上采用双SFP光纤链路，提高远距离通信的稳定性及可靠性。&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;交换机配置要求：&lt;/strong&gt; 各区域工业级PoE交换机建议配置不少于12个全千兆PoE电口及2个SFP光口，PoE总输出功率不低于240 W。同时预留适当端口及供电余量，以满足后续可能新增的毫米波雷达、网络摄像机及液位、气体等传感器设备的接入需求。具体PoE功率应根据前端设备实际负载进行核算。&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;区域网络上联方式：&lt;/strong&gt;&lt;strong style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;首区、中区：&lt;/strong&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt; 因距离集控室较远，区域PoE交换机通过SFP光模块及铠装光纤主干链路连接集控室核心交换机。&lt;/span&gt;&lt;strong style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;尾区：&lt;/strong&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt; 区域PoE交换机设置于集控室内或附近，采用短距离千兆以太网线直接连接核心交换机，无需光纤连接。&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;strong&gt;网络可靠性及防护：&lt;/strong&gt; 户外前端设备至区域PoE交换机的铜缆连接距离应控制在100 m以内，并根据船舶实际环境配置网络浪涌保护、设备电源防雷及可靠接地措施。对于距离超限或电气隔离要求较高的链路，应采用光纤传输。&lt;/p&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="180" width="1812" x="152" y="930" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-70" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-69" style="endArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;startArrow=classic;startFill=1;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="t5VuJKEPmmwBNS_HeLNY-12">
-          <mxGeometry relative="1" x="-0.3513" as="geometry">
-            <Array as="points">
-              <mxPoint x="2850" y="380" />
-              <mxPoint x="2410" y="380" />
-            </Array>
-            <mxPoint x="2903" y="360" as="sourcePoint" />
-            <mxPoint x="2860" y="515" as="targetPoint" />
+        <mxCell id="T93VvUQzkLo3vY9DJaw2-1" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-10" style="endArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=classic;startFill=1;endFill=1;" target="t5VuJKEPmmwBNS_HeLNY-3">
+          <mxGeometry relative="1" x="-0.7652" as="geometry">
+            <mxPoint x="490" y="819" as="sourcePoint" />
+            <mxPoint x="490" y="759" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-71" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-68" style="endArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;startArrow=classic;startFill=1;endFill=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="t5VuJKEPmmwBNS_HeLNY-69">
-          <mxGeometry relative="1" x="0.1778" as="geometry">
-            <mxPoint x="3380" y="490" as="sourcePoint" />
-            <mxPoint x="2920" y="755" as="targetPoint" />
+        <mxCell id="T93VvUQzkLo3vY9DJaw2-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="AP-WIFI-B01 无线网桥&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px;&quot;&gt;(电口1)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="155" x="2660" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="T93VvUQzkLo3vY9DJaw2-4" edge="1" parent="1" source="T93VvUQzkLo3vY9DJaw2-3" style="endArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;startArrow=classic;startFill=1;endFill=1;" target="t5VuJKEPmmwBNS_HeLNY-12">
+          <mxGeometry relative="1" x="-0.0338" as="geometry">
+            <mxPoint x="2890" y="420" as="sourcePoint" />
+            <mxPoint x="2840" y="420.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-72" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;span style=&quot;color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-weight: 600; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;全船网络拓扑总图&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;ol start=&quot;1&quot; style=&quot;margin: 16px 0px; padding-left: 18px; background-color: rgb(255, 255, 255); color: rgb(15, 17, 21);&quot;&gt;&lt;li style=&quot;color: light-dark(rgb(15, 17, 21), rgb(222, 223, 227)); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;&lt;p class=&quot;ds-markdown-paragraph&quot; style=&quot;margin-right: 0px; margin-bottom: 0px; margin-left: 0px; margin-top: 0px !important;&quot;&gt;&lt;span style=&quot;background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); color: light-dark(rgb(15, 17, 21), rgb(222, 223, 227));&quot;&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;全船按尾、中、首三区设置区域集控箱，为网络拓扑示意图，不含电气设备细节&lt;/font&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li style=&quot;color: light-dark(rgb(15, 17, 21), rgb(222, 223, 227)); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif;&quot;&gt;&lt;p class=&quot;ds-markdown-paragraph&quot; style=&quot;margin-right: 0px; margin-bottom: 0px; margin-left: 0px; margin-top: 0px !important;&quot;&gt;&lt;span style=&quot;background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); color: light-dark(rgb(15, 17, 21), rgb(222, 223, 227));&quot;&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;各区工业PoE交换机为前端设备供电并汇聚数据，再经双SFP铠装光纤主干网回传至集控室核心交换机。&lt;/font&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li style=&quot;&quot;&gt;&lt;p class=&quot;ds-markdown-paragraph&quot; style=&quot;margin-right: 0px; margin-bottom: 0px; margin-left: 0px; margin-top: 0px !important;&quot;&gt;&lt;font color=&quot;#0f1115&quot; face=&quot;quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Open Sans, Helvetica Neue, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 21px;&quot;&gt;各区工业PoE交换机建议不少于12个全千兆电口（另配 2×SFP 光口）、PoE总输出功率不低于 240 W，为可能新增的雷达、摄像头、传感器（如液位、气体）预留端口余量。&lt;/span&gt;&lt;/font&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
-          <mxGeometry height="180" width="1812" x="108" y="930" as="geometry" />
+        <mxCell id="T93VvUQzkLo3vY9DJaw2-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" value="AP-WIFI-B01 无线网桥&lt;div&gt;&lt;span style=&quot;color: rgb(0, 0, 0); font-size: 11px;&quot;&gt;(电口1)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="125.5" x="169.25" y="391" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
