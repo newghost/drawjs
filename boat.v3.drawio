@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="驳船网络拓扑优化版" id="Cb_mXRmLhPU1GARUiHpX">
-    <mxGraphModel dx="1432" dy="832" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="2906" dy="1688" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -22,7 +22,7 @@
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="岸基 / 卫星通信网关&lt;br&gt;防火墙 + SFP7/8 双链路" vertex="1">
           <mxGeometry height="50" width="230" x="457.5" y="421" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="集控室监控终端&lt;br&gt;核心电口2" vertex="1">
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="集控室监控终端&lt;br&gt;核心电口" vertex="1">
           <mxGeometry height="90" width="118.5" x="700" y="739.5" as="geometry" />
         </mxCell>
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-8" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-3" style="endArrow=none;startArrow=none;html=1;strokeColor=#0066CC;strokeWidth=1.5;" target="t5VuJKEPmmwBNS_HeLNY-5" value="电口聚合">
@@ -56,11 +56,11 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="MMW-T01 毫米波雷达&lt;div&gt;&lt;span style=&quot;font-size: 11px; font-weight: 700;&quot;&gt;(电口4)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="MMW-T01 毫米波雷达" vertex="1">
           <mxGeometry height="45" width="125.5" x="169.25" y="552" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-T01&lt;br&gt;串口转换设备" vertex="1">
-          <mxGeometry height="45" width="70" x="330" y="679" as="geometry" />
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-T01&lt;br&gt;串口转换设备&lt;div&gt;&lt;span style=&quot;font-weight: 700;&quot;&gt;(电口4)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="70" x="330" y="650" as="geometry" />
         </mxCell>
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=11;" value="CAM-PTZ-T01 球机&lt;div&gt;(电口2)&lt;/div&gt;" vertex="1">
           <mxGeometry height="45" width="125.5" x="169.25" y="449" as="geometry" />
@@ -102,19 +102,19 @@
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="MMW-M01 左舷毫米波" vertex="1">
           <mxGeometry height="45" width="150" x="1434" y="210" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-M01 转换设备&lt;div&gt;(电口5)&lt;/div&gt;" vertex="1">
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-M01 转换设备&lt;div&gt;(电口3)&lt;/div&gt;" vertex="1">
           <mxGeometry height="45" width="150" x="1434" y="285" as="geometry" />
         </mxCell>
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="MMW-M02 右舷毫米波" vertex="1">
           <mxGeometry height="45" width="150" x="1434" y="825" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-M02 转换设备&lt;div&gt;(电口6)&lt;/div&gt;" vertex="1">
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-M02 转换设备&lt;div&gt;(电口4)&lt;/div&gt;" vertex="1">
           <mxGeometry height="45" width="150" x="1434" y="770" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-M01 鱼眼Cam1&lt;div&gt;(电口2)&lt;/div&gt;" vertex="1">
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-M01 鱼眼Cam1&lt;div&gt;(电口1)&lt;/div&gt;" vertex="1">
           <mxGeometry height="45" width="150" x="1596" y="210" as="geometry" />
         </mxCell>
-        <mxCell id="t5VuJKEPmmwBNS_HeLNY-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-M02 鱼眼Cam2&lt;div&gt;(电口4)&lt;/div&gt;" vertex="1">
+        <mxCell id="t5VuJKEPmmwBNS_HeLNY-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-M02 鱼眼Cam2&lt;div&gt;(电口2)&lt;/div&gt;" vertex="1">
           <mxGeometry height="45" width="150" x="1596" y="825" as="geometry" />
         </mxCell>
         <mxCell id="t5VuJKEPmmwBNS_HeLNY-39" edge="1" parent="1" source="t5VuJKEPmmwBNS_HeLNY-33" style="endArrow=none;html=1;strokeColor=#D79B00;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;" target="t5VuJKEPmmwBNS_HeLNY-34">
