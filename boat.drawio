@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="驳船网络拓扑优化版" id="NN0JphuDMov_SHi4GrR5">
-    <mxGraphModel dx="8518" dy="4545" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="3744" dy="1724" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -37,7 +37,7 @@
         <mxCell id="AQgowPTmJDshOgTWYyHi-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#0066CC;strokeWidth=2;fontStyle=1;" value="中区工业PoE交换机&lt;br&gt;10电口 + 2×SFP&lt;br&gt;已用：电1~4 / SFP1~2" vertex="1">
           <mxGeometry height="80" width="230" x="1418" y="364" as="geometry" />
         </mxCell>
-        <mxCell id="AQgowPTmJDshOgTWYyHi-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#0066CC;strokeWidth=2;fontStyle=1;" value="首区工业PoE交换机&lt;br&gt;10电口 + 2×SFP&lt;br&gt;已用：电1~7 / SFP1~2" vertex="1">
+        <mxCell id="AQgowPTmJDshOgTWYyHi-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#0066CC;strokeWidth=2;fontStyle=1;" value="首区工业PoE交换机&lt;br&gt;10电口 + 2×SFP&lt;br&gt;已用：电1~8 / SFP1~2" vertex="1">
           <mxGeometry height="80" width="260" x="2280" y="405" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-15" edge="1" parent="1" source="AQgowPTmJDshOgTWYyHi-11" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#CC0000;strokeWidth=3;exitX=0.75;exitY=1;exitDx=0;exitDy=0;startFill=1;endFill=1;edgeStyle=orthogonalEdgeStyle;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="AQgowPTmJDshOgTWYyHi-4" value="SFP2 铠装光缆">
@@ -106,16 +106,16 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="MMW-M01 左舷毫米波" vertex="1">
-          <mxGeometry height="45" width="150" x="1355" y="130" as="geometry" />
+          <mxGeometry height="45" width="150" x="1354" y="130" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-M01 转换设备&lt;div&gt;(电口5)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="45" width="150" x="1355" y="205" as="geometry" />
+          <mxGeometry height="45" width="150" x="1354" y="205" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="MMW-M02 右舷毫米波" vertex="1">
-          <mxGeometry height="45" width="150" x="1355" y="745" as="geometry" />
+          <mxGeometry height="45" width="150" x="1354" y="745" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-M02 转换设备&lt;div&gt;(电口6)&lt;/div&gt;" vertex="1">
-          <mxGeometry height="45" width="150" x="1355" y="690" as="geometry" />
+          <mxGeometry height="45" width="150" x="1354" y="690" as="geometry" />
         </mxCell>
         <mxCell id="AQgowPTmJDshOgTWYyHi-44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;" value="CAM-FIS-M01 鱼眼Cam1&lt;div&gt;(电口2)&lt;/div&gt;" vertex="1">
           <mxGeometry height="45" width="150" x="1516" y="130" as="geometry" />
@@ -232,6 +232,31 @@
             <mxPoint x="340" y="550" as="sourcePoint" />
             <mxPoint x="441" y="576" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="5x1m8lzbq622aD18t6Gw-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="MMW-B03 船首毫米波" vertex="1">
+          <mxGeometry height="130" width="40" x="2818" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="5x1m8lzbq622aD18t6Gw-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;" value="CONV-B03 转换设备&lt;div&gt;(电口1)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="40" x="2750" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="5x1m8lzbq622aD18t6Gw-14" edge="1" parent="1" source="5x1m8lzbq622aD18t6Gw-13" style="endArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;startArrow=classic;startFill=1;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="AQgowPTmJDshOgTWYyHi-13">
+          <mxGeometry relative="1" x="-0.3513" as="geometry">
+            <Array as="points">
+              <mxPoint x="2770" y="300" />
+              <mxPoint x="2330" y="300" />
+            </Array>
+            <mxPoint x="2823" y="280" as="sourcePoint" />
+            <mxPoint x="2780" y="435" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5x1m8lzbq622aD18t6Gw-15" edge="1" parent="1" source="5x1m8lzbq622aD18t6Gw-12" style="endArrow=classic;html=1;strokeColor=#0066CC;strokeWidth=1.5;edgeStyle=orthogonalEdgeStyle;startArrow=classic;startFill=1;endFill=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="5x1m8lzbq622aD18t6Gw-13">
+          <mxGeometry relative="1" x="0.1778" as="geometry">
+            <mxPoint x="3300" y="410" as="sourcePoint" />
+            <mxPoint x="2840" y="675" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5x1m8lzbq622aD18t6Gw-16" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;span style=&quot;color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-weight: 600; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;全船网络拓扑总图&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;ol start=&quot;1&quot; style=&quot;margin: 16px 0px; padding-left: 18px; color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; background-color: rgb(255, 255, 255);&quot;&gt;&lt;li style=&quot;&quot;&gt;&lt;p class=&quot;ds-markdown-paragraph&quot; style=&quot;margin-right: 0px; margin-bottom: 0px; margin-left: 0px; margin-top: 0px !important;&quot;&gt;&lt;span style=&quot;background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); color: light-dark(rgb(15, 17, 21), rgb(222, 223, 227));&quot;&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;全船按尾、中、首三区设置区域集控箱，为网络拓扑示意图，不含电气设备细节&lt;/font&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li style=&quot;&quot;&gt;&lt;p class=&quot;ds-markdown-paragraph&quot; style=&quot;margin-right: 0px; margin-bottom: 0px; margin-left: 0px; margin-top: 0px !important;&quot;&gt;&lt;span style=&quot;background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); color: light-dark(rgb(15, 17, 21), rgb(222, 223, 227));&quot;&gt;&lt;font style=&quot;font-size: 21px;&quot;&gt;各区工业PoE交换机为前端设备供电并汇聚数据，再经双SFP铠装光纤主干网回传至集控室核心交换机。&lt;/font&gt;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ol&gt;" vertex="1">
+          <mxGeometry height="90" width="1576" x="28" y="850" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
