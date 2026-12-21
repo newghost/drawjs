@@ -1,0 +1,62 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="毫米波雷达供电与回传拓扑" id="obtIEGySu5qZfP4UAz0b">
+    <mxGraphModel dx="2601" dy="1659" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dh_vVPcZZfma4S52t3cH-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="720" width="1480" x="-220" y="-90" as="geometry" />
+        </mxCell>
+        <mxCell id="dh_vVPcZZfma4S52t3cH-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="540" width="1060" x="160" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="dh_vVPcZZfma4S52t3cH-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F2428;strokeColor=#1F2428;fontColor=#FFFFFF;fontSize=14;fontStyle=1;" value="区域PoE汇聚交换机" vertex="1">
+          <mxGeometry height="115" width="180" x="-200" y="127.5" as="geometry" />
+        </mxCell>
+        <mxCell id="dh_vVPcZZfma4S52t3cH-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F2428;strokeColor=#1F2428;fontColor=#FFFFFF;fontSize=14;fontStyle=1;" value="工业PoE分离器/供电模块&#xa;隔离型" vertex="1">
+          <mxGeometry height="130" width="335" x="220" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dh_vVPcZZfma4S52t3cH-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F2428;strokeColor=#1F2428;fontColor=#FFFFFF;fontSize=14;fontStyle=1;" value="毫米波雷达" vertex="1">
+          <mxGeometry height="105" width="210" x="950" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="dh_vVPcZZfma4S52t3cH-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F2428;strokeColor=#1F2428;fontColor=#FFFFFF;fontSize=14;fontStyle=1;" value="转换器/协议转换" vertex="1">
+          <mxGeometry height="105" width="275" x="830" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="dh_vVPcZZfma4S52t3cH-7" edge="1" parent="1" source="dh_vVPcZZfma4S52t3cH-4" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#1F1F1F;strokeWidth=2;endArrow=classic;endFill=1;labelBackgroundColor=#666666;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" target="dh_vVPcZZfma4S52t3cH-6" value="DC 12/24V">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dh_vVPcZZfma4S52t3cH-8" edge="1" parent="1" source="dh_vVPcZZfma4S52t3cH-4" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#000000;strokeWidth=2;endArrow=classic;endFill=1;labelBackgroundColor=#666666;fontColor=#FFFFFF;fontSize=12;fontStyle=1;exitX=0.684;exitY=0.005;exitDx=0;exitDy=0;startArrow=none;startFill=0;exitPerimeter=0;" target="dh_vVPcZZfma4S52t3cH-5" value="DC 12/24V">
+          <mxGeometry relative="1" x="0.1704" as="geometry">
+            <Array as="points">
+              <mxPoint x="449.1" y="72.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dh_vVPcZZfma4S52t3cH-9" edge="1" parent="1" source="dh_vVPcZZfma4S52t3cH-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#9999FF;strokeWidth=2;endArrow=classic;endFill=1;labelBackgroundColor=#666666;fontColor=#FFFFFF;fontSize=12;fontStyle=1;entryX=0.75;entryY=0;entryDx=0;entryDy=0;startArrow=classic;startFill=1;" value="雷达数据/串口">
+          <mxGeometry relative="1" x="-0.194" as="geometry">
+            <Array as="points">
+              <mxPoint x="1056.25" y="170" />
+              <mxPoint x="1056.25" y="170" />
+            </Array>
+            <mxPoint x="1020" y="115" as="sourcePoint" />
+            <mxPoint x="1056.25" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dh_vVPcZZfma4S52t3cH-10" edge="1" parent="1" source="dh_vVPcZZfma4S52t3cH-6" style="edgeStyle=orthogonalEdgeStyle;strokeColor=#3333FF;strokeWidth=3;endArrow=classic;endFill=1;labelBackgroundColor=#666666;fontColor=#FFFFFF;fontSize=12;fontStyle=1;startArrow=classic;startFill=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="dh_vVPcZZfma4S52t3cH-4" value="以太网数据">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="420" />
+              <mxPoint x="720" y="217.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dh_vVPcZZfma4S52t3cH-11" edge="1" parent="1" source="dh_vVPcZZfma4S52t3cH-3" style="strokeColor=#3333FF;strokeWidth=4;endArrow=classic;endFill=1;labelBackgroundColor=#666666;fontColor=#FFFFFF;fontSize=12;fontStyle=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;startArrow=classic;startFill=1;" target="dh_vVPcZZfma4S52t3cH-4" value="PoE 48V + 数据">
+          <mxGeometry relative="1" x="0.1798" as="geometry" />
+        </mxCell>
+        <mxCell id="dh_vVPcZZfma4S52t3cH-12" parent="1" style="text;whiteSpace=wrap;html=1;fontSize=16;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;strong style=&quot;font-weight: 600; color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;&lt;span class=&quot;&quot; style=&quot;&quot;&gt;毫米波雷达局域供电与通信图&lt;/span&gt;&lt;/strong&gt;&lt;span class=&quot;&quot; style=&quot;color: rgb(15, 17, 21); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;：&lt;/span&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;&quot;&gt;&lt;span class=&quot;&quot; style=&quot;orphans: 2; text-align: start; text-indent: 0px; widows: 2; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; color: rgb(15, 17, 21);&quot;&gt;&lt;font color=&quot;#0f1115&quot; face=&quot;quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell, Open Sans, Helvetica Neue, sans-serif&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;当毫米波雷达为串口输出时，需要协议转换将串口协议转为以太网协议。&lt;/span&gt;&lt;/font&gt;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); color: light-dark(rgb(15, 17, 21), rgb(222, 223, 227)); font-family: quote-cjk-patch, Inter, system-ui, -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Roboto, Oxygen, Ubuntu, Cantarell, &amp;quot;Open Sans&amp;quot;, &amp;quot;Helvetica Neue&amp;quot;, sans-serif; font-size: 18px;&quot;&gt;建议采用，区域PoE交换机经隔离型PoE分离器分出DC电源与数据，分出2路DC分别给毫米波雷达和协议转换器供电；&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="1290" x="-185" y="520" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
