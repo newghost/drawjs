@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="驳船网络拓扑优化版" id="6pt5BR6NmmDaYHMCvaj4">
-    <mxGraphModel dx="2080" dy="915" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="1733" dy="763" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -292,7 +292,7 @@
             <mxPoint x="1680" y="964" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WKqBHrjpGzaVKCh0jU7L-68" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;p&gt;&lt;strong&gt;&lt;span&gt;船舶网络VLAN划分：&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;span&gt;VLAN 10（视频监控网络）：用于摄像头、鱼眼摄像机、PTZ球机及视频接入设备的数据传输。&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span&gt;VLAN 20（感知与融合）&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;：4D 毫米波雷达、数采、边缘 AI 业务&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span&gt;VLAN 30（船岸通信网络）：用于4G、卫星通信、无线网桥等外部通信链路接入，以及MQTT、REST API、云端数据同步。&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;VLAN 99（网络管理网络）：用于交换机、防火墙及网络设备的统一管理。&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+        <mxCell id="WKqBHrjpGzaVKCh0jU7L-68" parent="1" style="text;whiteSpace=wrap;html=1;" value="&lt;p&gt;&lt;strong&gt;&lt;span&gt;船舶网络VLAN划分：&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;&lt;span&gt;VLAN 10（视频监控网络）：用于摄像头、鱼眼摄像机、PTZ球机及视频接入设备的数据传输。&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span&gt;VLAN 20（感知与融合）&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;：4D 毫米波雷达、数采、边缘 AI 业务。&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span&gt;VLAN 30（船岸通信网络）：用于4G、卫星通信、无线网桥等外部通信链路接入，以及MQTT、REST API、云端数据同步。&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;VLAN 99（网络管理网络）：用于交换机、防火墙及网络设备的统一管理。&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
           <mxGeometry height="160" width="855" x="2001" y="1010" as="geometry" />
         </mxCell>
       </root>
